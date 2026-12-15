@@ -7,7 +7,7 @@ contents:
   packages:
     - wolfi-baselayout@wolfi
     - ca-certificates-bundle@wolfi
-    - curl=8.12.1-r0@wolfi
+    - curl=8.24.0-r0@wolfi
 
 archs:
   - x86_64
