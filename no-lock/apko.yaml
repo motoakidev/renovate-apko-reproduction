@@ -6,7 +6,7 @@ contents:
   packages:
     - wolfi-baselayout
     - ca-certificates-bundle
-    - git=2.47.1-r0
+    - git=2.98.0-r1
 
 archs:
   - x86_64
