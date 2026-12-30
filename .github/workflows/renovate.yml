@@ -10,7 +10,7 @@ on:
       renovate_repo:
         description: GitHub repo to build Renovate from (e.g. renovatebot/renovate)
         required: false
-        default: msasaki666/renovate
+        default: motoakidev/renovate
   schedule:
     - cron: "0 6 * * 1"
 
@@ -32,7 +32,7 @@ jobs:
       - name: Check out Renovate
         uses: actions/checkout@v4
         with:
-          repository: ${{ inputs.renovate_repo || 'msasaki666/renovate' }}
+          repository: ${{ inputs.renovate_repo || 'motoakidev/renovate' }}
           ref: ${{ inputs.renovate_ref || 'feat/apko-manager' }}
           path: renovate
 
